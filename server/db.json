@@ -1,0 +1,1275 @@
+{
+  "users": [
+    {
+      "id": "f291af5b-74d5-46aa-9ab2-5ee85ec3579a",
+      "email": "tabletkindfire@gmail.com",
+      "name": "123456",
+      "passwordHash": "$2b$10$xud.Y2oOzeIfV4a1ua.xO.oA3jAp/POf49zZjE1eMMhrv9dAgswgG",
+      "role": "user",
+      "createdAt": "2026-11-19T08:45:40.099Z"
+    },
+    {
+      "id": "c6b52e12-3ca8-498b-bd5d-e288bfa69d26",
+      "email": "admin@example.com",
+      "name": "Quản trị viên DeskFlow",
+      "phone": "0901234567",
+      "passwordHash": "$2b$10$NZ8V5TUz48yLukVrtUWVe.9IdmN91fS.Ud1YsxlaFdrKbY.tOs9NW",
+      "role": "admin",
+      "status": "active",
+      "points": 500,
+      "tier": "Silver",
+      "addresses": [],
+      "createdAt": "2026-12-01T08:23:31.764Z",
+      "updatedAt": "2026-12-01T08:23:31.764Z"
+    },
+    {
+      "id": "601889ac-fb38-464a-a481-f4c996a48291",
+      "email": "user@example.com",
+      "name": "Nguyễn Văn A",
+      "phone": "0912345678",
+      "passwordHash": "$2b$10$lrR73uMWpYLSGy77jdeLo.IMNKekmlQo8Jyrgax2/5iSK/dbw3bMu",
+      "role": "user",
+      "status": "active",
+      "points": 150,
+      "tier": "Bronze",
+      "addresses": [
+        {
+          "id": "4320f111-9f6e-4154-b92a-479ec7f85022",
+          "label": "Văn phòng",
+          "recipientName": "Nguyễn Văn A",
+          "recipientPhone": "0912345678",
+          "address": "123 Nguyễn Huệ",
+          "city": "TP. Hồ Chí Minh",
+          "ward": "Phường Bến Nghé",
+          "isDefault": true
+        }
+      ],
+      "createdAt": "2026-12-01T08:23:31.820Z",
+      "updatedAt": "2026-12-01T08:23:31.820Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "SP001",
+      "ten": "Điện Thoại Thông Minh X1",
+      "mo_ta": "Màn hình OLED 6.5 inch, camera 64MP, pin 5000mAh sạc siêu tốc.",
+      "hinh_anh": "https://picsum.photos/400/400?random=1",
+      "gia": 1000,
+      "ton_kho": 36,
+      "sku": "SKU-SP001",
+      "brand": "DeskFlow",
+      "categorySlug": "thiet-bi-cong-nghe",
+      "categoryName": "Thiết bị công nghệ",
+      "salePrice": 0,
+      "images": [
+        "https://picsum.photos/400/400?random=1"
+      ],
+      "specs": {
+        "Thương hiệu": "DeskFlow",
+        "Bảo hành": "12 tháng chính hãng"
+      },
+      "variants": [],
+      "isFeatured": true,
+      "isNew": false,
+      "isBestseller": true,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "soldCount": 21,
+      "createdAt": "2026-12-01T08:23:31.696Z",
+      "updatedAt": "2026-12-05T07:32:48.465Z"
+    },
+    {
+      "id": "SP002",
+      "ten": "Tai Nghe Bluetooth Không Dây Pro",
+      "gia": 850000,
+      "mo_ta": "Chống ồn chủ động ANC, âm bass sâu, pin sử dụng liên tục 8 giờ.",
+      "hinh_anh": "https://picsum.photos/400/400?random=2",
+      "so_luong": 2,
+      "ton_kho": 120,
+      "sku": "SKU-SP002",
+      "brand": "TechCraft",
+      "categorySlug": "thiet-bi-cong-nghe",
+      "categoryName": "Thiết bị công nghệ",
+      "salePrice": null,
+      "images": [
+        "https://picsum.photos/400/400?random=2"
+      ],
+      "specs": {
+        "Thương hiệu": "DeskFlow",
+        "Bảo hành": "12 tháng chính hãng"
+      },
+      "variants": [],
+      "isFeatured": true,
+      "isNew": false,
+      "isBestseller": false,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "soldCount": 24,
+      "createdAt": "2026-11-30T08:23:31.697Z"
+    },
+    {
+      "id": "SP003",
+      "ten": "Balo Du Lịch Chống Nước",
+      "gia": 450000,
+      "mo_ta": "Chất liệu vải Oxford chống thấm nước, dung tích 35L, nhiều ngăn tiện lợi.",
+      "hinh_anh": "https://picsum.photos/400/400?random=3",
+      "so_luong": 1,
+      "ton_kho": 80,
+      "sku": "SKU-SP003",
+      "brand": "DeskFlow",
+      "categorySlug": "luu-tru-decor",
+      "categoryName": "Lưu trữ & Decor",
+      "salePrice": null,
+      "images": [
+        "https://picsum.photos/400/400?random=3"
+      ],
+      "specs": {
+        "Thương hiệu": "DeskFlow",
+        "Bảo hành": "12 tháng chính hãng"
+      },
+      "variants": [],
+      "isFeatured": true,
+      "isNew": false,
+      "isBestseller": true,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "soldCount": 36,
+      "createdAt": "2026-11-29T08:23:31.697Z"
+    },
+    {
+      "id": "SP004",
+      "ten": "Giày Thể Thao Nam Siêu Nhẹ",
+      "gia": 650000,
+      "mo_ta": "Đế EVA siêu nhẹ, mặt lưới thoáng khí, thích hợp chạy bộ và tập gym.",
+      "hinh_anh": "https://picsum.photos/400/400?random=4",
+      "so_luong": 1,
+      "ton_kho": 55,
+      "sku": "SKU-SP004",
+      "brand": "TechCraft",
+      "categorySlug": "thiet-bi-cong-nghe",
+      "categoryName": "Thiết bị công nghệ",
+      "salePrice": 552500,
+      "images": [
+        "https://picsum.photos/400/400?random=4"
+      ],
+      "specs": {
+        "Thương hiệu": "DeskFlow",
+        "Bảo hành": "12 tháng chính hãng"
+      },
+      "variants": [],
+      "isFeatured": true,
+      "isNew": false,
+      "isBestseller": false,
+      "rating": 4,
+      "reviewCount": 1,
+      "soldCount": 48,
+      "createdAt": "2026-11-28T08:23:31.697Z"
+    },
+    {
+      "id": "SP005",
+      "ten": "Đồng Hồ Thông Minh Sport Fit",
+      "gia": 1200000,
+      "mo_ta": "Đo nhịp tim, nồng độ oxy trong máu SpO2, theo dõi giấc ngủ, chống nước 5ATM.",
+      "hinh_anh": "https://picsum.photos/400/400?random=5",
+      "so_luong": 1,
+      "ton_kho": 30,
+      "sku": "SKU-SP005",
+      "brand": "DeskFlow",
+      "categorySlug": "thiet-bi-cong-nghe",
+      "categoryName": "Thiết bị công nghệ",
+      "salePrice": null,
+      "images": [
+        "https://picsum.photos/400/400?random=5"
+      ],
+      "specs": {
+        "Thương hiệu": "DeskFlow",
+        "Bảo hành": "12 tháng chính hãng"
+      },
+      "variants": [],
+      "isFeatured": true,
+      "isNew": false,
+      "isBestseller": true,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "soldCount": 60,
+      "createdAt": "2026-11-27T08:23:31.697Z"
+    },
+    {
+      "id": "SP006",
+      "ten": "Sạc Dự Phòng 20000mAh",
+      "gia": 350000,
+      "mo_ta": "Hỗ trợ sạc nhanh 20W, tích hợp 2 cổng USB và 1 cổng Type-C.",
+      "hinh_anh": "https://picsum.photos/400/400?random=6",
+      "so_luong": 3,
+      "ton_kho": 200,
+      "sku": "SKU-SP006",
+      "brand": "TechCraft",
+      "categorySlug": "thiet-bi-cong-nghe",
+      "categoryName": "Thiết bị công nghệ",
+      "salePrice": null,
+      "images": [
+        "https://picsum.photos/400/400?random=6"
+      ],
+      "specs": {
+        "Thương hiệu": "DeskFlow",
+        "Bảo hành": "12 tháng chính hãng"
+      },
+      "variants": [],
+      "isFeatured": true,
+      "isNew": true,
+      "isBestseller": false,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "soldCount": 72,
+      "createdAt": "2026-11-26T08:23:31.697Z"
+    },
+    {
+      "id": "SP007",
+      "ten": "Bàn Phím Cơ Gaming RGB",
+      "gia": 950000,
+      "mo_ta": "Switch Blue cơ học, đèn LED RGB 16.8 triệu màu, tuổi thọ 50 triệu lần nhấn.",
+      "hinh_anh": "https://picsum.photos/400/400?random=7",
+      "so_luong": 1,
+      "ton_kho": 15,
+      "sku": "SKU-SP007",
+      "brand": "DeskFlow",
+      "categorySlug": "thiet-bi-cong-nghe",
+      "categoryName": "Thiết bị công nghệ",
+      "salePrice": 807500,
+      "images": [
+        "https://picsum.photos/400/400?random=7"
+      ],
+      "specs": {
+        "Thương hiệu": "DeskFlow",
+        "Bảo hành": "12 tháng chính hãng"
+      },
+      "variants": [],
+      "isFeatured": false,
+      "isNew": true,
+      "isBestseller": true,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "soldCount": 84,
+      "createdAt": "2026-11-25T08:23:31.697Z"
+    },
+    {
+      "id": "SP008",
+      "ten": "Chuột Không Dây Silent",
+      "gia": 150000,
+      "mo_ta": "Thiết kế công thái học, nút click chống ồn, kết nối receiver USB 2.4GHz.",
+      "hinh_anh": "https://picsum.photos/400/400?random=8",
+      "so_luong": 5,
+      "ton_kho": 300,
+      "sku": "SKU-SP008",
+      "brand": "TechCraft",
+      "categorySlug": "thiet-bi-cong-nghe",
+      "categoryName": "Thiết bị công nghệ",
+      "salePrice": null,
+      "images": [
+        "https://picsum.photos/400/400?random=8"
+      ],
+      "specs": {
+        "Thương hiệu": "DeskFlow",
+        "Bảo hành": "12 tháng chính hãng"
+      },
+      "variants": [],
+      "isFeatured": false,
+      "isNew": true,
+      "isBestseller": false,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "soldCount": 96,
+      "createdAt": "2026-11-24T08:23:31.697Z"
+    },
+    {
+      "id": "SP009",
+      "ten": "Áo Thun Cotton Nam Cổ Tròn",
+      "gia": 120000,
+      "mo_ta": "100% cotton co giãn 4 chiều, thấm hút mồ hôi tốt, form chuẩn châu Á.",
+      "hinh_anh": "https://picsum.photos/400/400?random=9",
+      "so_luong": 4,
+      "ton_kho": 500,
+      "sku": "SKU-SP009",
+      "brand": "DeskFlow",
+      "categorySlug": "phong-cach-song",
+      "categoryName": "Phong cách sống",
+      "salePrice": null,
+      "images": [
+        "https://picsum.photos/400/400?random=9"
+      ],
+      "specs": {
+        "Thương hiệu": "DeskFlow",
+        "Bảo hành": "12 tháng chính hãng"
+      },
+      "variants": [],
+      "isFeatured": false,
+      "isNew": true,
+      "isBestseller": true,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "soldCount": 108,
+      "createdAt": "2026-11-23T08:23:31.697Z"
+    },
+    {
+      "id": "SP010",
+      "ten": "Bình Giữ Nhiệt Inox 304 500ml",
+      "gia": 180000,
+      "mo_ta": "Giữ nóng 8 tiếng, giữ lạnh 12 tiếng, chất liệu an toàn không gỉ sét.",
+      "hinh_anh": "https://picsum.photos/400/400?random=10",
+      "so_luong": 2,
+      "ton_kho": 90,
+      "sku": "SKU-SP010",
+      "brand": "TechCraft",
+      "categorySlug": "phong-cach-song",
+      "categoryName": "Phong cách sống",
+      "salePrice": null,
+      "images": [
+        "https://picsum.photos/400/400?random=10"
+      ],
+      "specs": {
+        "Thương hiệu": "DeskFlow",
+        "Bảo hành": "12 tháng chính hãng"
+      },
+      "variants": [],
+      "isFeatured": false,
+      "isNew": true,
+      "isBestseller": false,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "soldCount": 120,
+      "createdAt": "2026-11-22T08:23:31.697Z"
+    },
+    {
+      "id": "yVQBNGD_kmM",
+      "ten": "iphone",
+      "mo_ta": "iPhone Duo gây ấn tượng với thiết kế màn hình gập độc đáo, mang đến không gian hiển thị rộng rãi khi mở máy. Với bộ hình nền được thiết kế phù hợp cho từng màn hình, người dùng có thể tạo diện mạo mới mẻ và đồng nhất cho thiết bị.",
+      "hinh_anh": "https://cdn-media.sforum.vn/storage/app/media/nhuy/hinh-nen-iphone-duo-hinh-1.jpg",
+      "gia": 25000000,
+      "ton_kho": 100,
+      "sku": "SKU-YVQBNGD_KMM",
+      "brand": "DeskFlow",
+      "categorySlug": "thiet-bi-cong-nghe",
+      "categoryName": "Thiết bị công nghệ",
+      "salePrice": null,
+      "images": [
+        "https://cdn-media.sforum.vn/storage/app/media/nhuy/hinh-nen-iphone-duo-hinh-1.jpg"
+      ],
+      "specs": {
+        "Thương hiệu": "DeskFlow",
+        "Bảo hành": "12 tháng chính hãng"
+      },
+      "variants": [],
+      "isFeatured": false,
+      "isNew": true,
+      "isBestseller": true,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "soldCount": 132,
+      "createdAt": "2026-11-21T08:23:31.697Z"
+    },
+    {
+      "id": "6pdyuXa98Cs",
+      "ten": "",
+      "mo_ta": "",
+      "hinh_anh": "",
+      "gia": 0,
+      "ton_kho": 0,
+      "sku": "SKU-6PDYUXA98CS",
+      "brand": "TechCraft",
+      "categorySlug": "thiet-bi-cong-nghe",
+      "categoryName": "Thiết bị công nghệ",
+      "salePrice": null,
+      "images": [
+        "https://picsum.photos/seed/6pdyuXa98Cs/600/600"
+      ],
+      "specs": {
+        "Thương hiệu": "DeskFlow",
+        "Bảo hành": "12 tháng chính hãng"
+      },
+      "variants": [],
+      "isFeatured": false,
+      "isNew": true,
+      "isBestseller": false,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "soldCount": 144,
+      "createdAt": "2026-11-20T08:23:31.697Z"
+    },
+    {
+      "id": "SP011",
+      "sku": "DF-DESK-01",
+      "ten": "Bàn Nâng Hạ Điện Dual-Motor Pro",
+      "gia": 7900000,
+      "salePrice": 6890000,
+      "brand": "DeskFlow",
+      "categorySlug": "ban-lam-viec",
+      "mo_ta": "Bàn nâng hạ 2 động cơ êm ái dưới 45dB, mặt gỗ sồi phủ Melamine chống trầy 140x70cm, lưu 4 vị trí độ cao.",
+      "hinh_anh": "https://picsum.photos/seed/deskpro1/600/600",
+      "images": [
+        "https://picsum.photos/seed/deskpro1/600/600",
+        "https://picsum.photos/seed/deskpro2/600/600",
+        "https://picsum.photos/seed/deskpro3/600/600"
+      ],
+      "ton_kho": 21,
+      "isFeatured": true,
+      "isNew": true,
+      "isBestseller": true,
+      "soldCount": 89,
+      "rating": 4.9,
+      "reviewCount": 2,
+      "specs": {
+        "Kích thước": "140 x 70 cm",
+        "Độ cao": "70 - 120 cm",
+        "Tải trọng": "120 kg",
+        "Bảo hành": "36 tháng"
+      },
+      "variants": [
+        {
+          "id": "v-desk-walnut",
+          "name": "Gỗ Óc Chó - Khung Đen",
+          "price": 6890000,
+          "stock": 14
+        },
+        {
+          "id": "v-desk-oak",
+          "name": "Gỗ Sồi Sáng - Khung Trắng",
+          "price": 6990000,
+          "stock": 10
+        }
+      ],
+      "categoryName": "Bàn làm việc nâng hạ",
+      "createdAt": "2026-11-19T08:23:31.697Z"
+    },
+    {
+      "id": "SP012",
+      "sku": "DF-CHAIR-01",
+      "ten": "Ghế Công Thái Học AeroMesh X5",
+      "gia": 5400000,
+      "salePrice": 4690000,
+      "brand": "DeskFlow",
+      "categorySlug": "ghe-cong-thai-hoc",
+      "mo_ta": "Lưới Wintex Hàn Quốc thoáng khí, tựa lưng 2 mảnh ôm sát thắt lưng, kê tay 4D, ngả lưng 135 độ.",
+      "hinh_anh": "https://picsum.photos/seed/chairx5a/600/600",
+      "images": [
+        "https://picsum.photos/seed/chairx5a/600/600",
+        "https://picsum.photos/seed/chairx5b/600/600"
+      ],
+      "ton_kho": 18,
+      "isFeatured": true,
+      "isNew": true,
+      "isBestseller": true,
+      "soldCount": 112,
+      "rating": 4.8,
+      "reviewCount": 1,
+      "specs": {
+        "Chất liệu": "Lưới thoáng khí + Hợp kim nhôm",
+        "Kê tay": "4D điều chỉnh đa hướng",
+        "Piston": "Class 4 BIFMA",
+        "Bảo hành": "36 tháng"
+      },
+      "variants": [
+        {
+          "id": "v-chair-black",
+          "name": "Đen Obsidian",
+          "price": 4690000,
+          "stock": 12
+        },
+        {
+          "id": "v-chair-grey",
+          "name": "Xám Titan",
+          "price": 4790000,
+          "stock": 6
+        }
+      ],
+      "categoryName": "Ghế công thái học",
+      "createdAt": "2026-11-18T08:23:31.697Z"
+    },
+    {
+      "id": "SP013",
+      "sku": "DF-ARM-01",
+      "ten": "Arm Màn Hình Khí Nén FlexArm G1",
+      "gia": 1350000,
+      "salePrice": 1090000,
+      "brand": "DeskFlow",
+      "categorySlug": "phu-kien-man-hinh",
+      "mo_ta": "Tay nâng màn hình trợ lực khí nén phù hợp màn 17–34 inch, chuẩn VESA 75x75 / 100x100, giấu dây gọn gàng.",
+      "hinh_anh": "https://picsum.photos/seed/flexarm1/600/600",
+      "images": [
+        "https://picsum.photos/seed/flexarm1/600/600",
+        "https://picsum.photos/seed/flexarm2/600/600"
+      ],
+      "ton_kho": 42,
+      "isFeatured": true,
+      "isNew": false,
+      "isBestseller": true,
+      "soldCount": 150,
+      "rating": 4.9,
+      "reviewCount": 0,
+      "specs": {
+        "Kích thước màn": "17 - 34 inch",
+        "Tải trọng": "2 - 9 kg",
+        "Chuẩn VESA": "75x75 / 100x100 mm"
+      },
+      "variants": [],
+      "categoryName": "Phụ kiện màn hình",
+      "createdAt": "2026-11-17T08:23:31.697Z"
+    },
+    {
+      "id": "SP014",
+      "sku": "DF-LAMP-01",
+      "ten": "Đèn Treo Màn Hình Chống Chói ProBar",
+      "gia": 980000,
+      "salePrice": 790000,
+      "brand": "LumiDesk",
+      "categorySlug": "phu-kien-man-hinh",
+      "mo_ta": "Chiếu sáng bất đối xứng không hắt bóng màn hình, điều chỉnh nhiệt độ màu 2700K–6500K bằng núm xoay không dây.",
+      "hinh_anh": "https://picsum.photos/seed/lightbar1/600/600",
+      "images": [
+        "https://picsum.photos/seed/lightbar1/600/600"
+      ],
+      "ton_kho": 36,
+      "isFeatured": false,
+      "isNew": true,
+      "isBestseller": false,
+      "soldCount": 44,
+      "rating": 4.7,
+      "reviewCount": 0,
+      "specs": {
+        "CRI": "Ra > 95",
+        "Nguồn": "USB-C 5V",
+        "Chiều dài": "45 cm"
+      },
+      "variants": [],
+      "categoryName": "Phụ kiện màn hình",
+      "createdAt": "2026-11-16T08:23:31.697Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "Bàn làm việc nâng hạ",
+      "slug": "ban-lam-viec",
+      "description": "Bàn nâng hạ thông minh điều chỉnh độ cao, tối ưu tư thế làm việc.",
+      "image": "https://picsum.photos/seed/deskcat1/600/400",
+      "isFeatured": true
+    },
+    {
+      "id": "cat-2",
+      "name": "Ghế công thái học",
+      "slug": "ghe-cong-thai-hoc",
+      "description": "Ghế lưới ergonomic nâng đỡ cột sống suốt 8+ giờ làm việc.",
+      "image": "https://picsum.photos/seed/chaircat2/600/400",
+      "isFeatured": true
+    },
+    {
+      "id": "cat-3",
+      "name": "Phụ kiện màn hình",
+      "slug": "phu-kien-man-hinh",
+      "description": "Arm màn hình, giá nâng và giải pháp bố trí góc nhìn chuẩn.",
+      "image": "https://picsum.photos/seed/monitorcat3/600/400",
+      "isFeatured": true
+    },
+    {
+      "id": "cat-4",
+      "name": "Thiết bị công nghệ",
+      "slug": "thiet-bi-cong-nghe",
+      "description": "Bàn phím cơ, chuột silent, tai nghe và phụ kiện sạc nhanh.",
+      "image": "https://picsum.photos/seed/techcat4/600/400",
+      "isFeatured": true
+    },
+    {
+      "id": "cat-5",
+      "name": "Lưu trữ & Decor",
+      "slug": "luu-tru-decor",
+      "description": "Balo chống nước, khay quản lý dây cáp và phụ kiện bàn gọn gàng.",
+      "image": "https://picsum.photos/seed/decorcat5/600/400",
+      "isFeatured": false
+    },
+    {
+      "id": "cat-6",
+      "name": "Phong cách sống",
+      "slug": "phong-cach-song",
+      "description": "Bình giữ nhiệt, áo thun cotton và vật dụng hàng ngày tối giản.",
+      "image": "https://picsum.photos/seed/lifecat6/600/400",
+      "isFeatured": false
+    }
+  ],
+  "orders": [
+    {
+      "id": "420e1965-0029-4fc7-aaa3-c44b758d2f44",
+      "orderCode": "DF261205-7406",
+      "paymentRef": "DF2612057406",
+      "trackingToken": "a820a2ac791548569fac9b8f9ab42df2",
+      "idempotencyKey": "ord_1796456864801_yjnvksh6",
+      "userId": "c6b52e12-3ca8-498b-bd5d-e288bfa69d26",
+      "customerName": "Quản trị viên DeskFlow",
+      "customerEmail": "admin@example.com",
+      "customerPhone": "0901234567",
+      "address": "t1",
+      "city": "TP. Hồ Chí Minh",
+      "ward": "",
+      "note": "",
+      "shippingMethod": "standard",
+      "paymentMethod": "bank_transfer",
+      "paymentStatus": "unpaid",
+      "status": "Pending",
+      "items": [
+        {
+          "productId": "SP001",
+          "variantId": null,
+          "variantName": null,
+          "sku": "SKU-SP001",
+          "ten": "Điện Thoại Thông Minh X1",
+          "hinh_anh": "https://picsum.photos/400/400?random=1",
+          "unitPrice": 1000,
+          "quantity": 1,
+          "lineTotal": 1000
+        }
+      ],
+      "subtotal": 1000,
+      "shippingFee": 30000,
+      "discountAmount": 0,
+      "voucherCode": null,
+      "totalAmount": 31000,
+      "pointsAwarded": false,
+      "statusHistory": [
+        {
+          "status": "Pending",
+          "note": "Đơn hàng vừa được tạo",
+          "at": "2026-12-05T07:47:55.759Z"
+        }
+      ],
+      "createdAt": "2026-12-05T07:47:55.759Z",
+      "updatedAt": "2026-12-05T07:47:55.759Z"
+    },
+    {
+      "id": "abc1fcea-ef7c-4eba-9da3-813f143f48d3",
+      "orderCode": "DF261205-7018",
+      "paymentRef": "DF2612057018",
+      "trackingToken": "f4495725dfb34491959233395f179719",
+      "idempotencyKey": "ord_1796455981743_lrmmd8b7",
+      "userId": "c6b52e12-3ca8-498b-bd5d-e288bfa69d26",
+      "customerName": "Quản trị viên DeskFlow",
+      "customerEmail": "admin@example.com",
+      "customerPhone": "0901234567",
+      "address": "t1",
+      "city": "TP. Hồ Chí Minh",
+      "ward": "",
+      "note": "",
+      "shippingMethod": "standard",
+      "paymentMethod": "bank_transfer",
+      "paymentStatus": "unpaid",
+      "status": "Pending",
+      "items": [
+        {
+          "productId": "SP001",
+          "variantId": null,
+          "variantName": null,
+          "sku": "SKU-SP001",
+          "ten": "Điện Thoại Thông Minh X1",
+          "hinh_anh": "https://picsum.photos/400/400?random=1",
+          "unitPrice": 1000,
+          "quantity": 2,
+          "lineTotal": 2000
+        }
+      ],
+      "subtotal": 2000,
+      "shippingFee": 30000,
+      "discountAmount": 0,
+      "voucherCode": null,
+      "totalAmount": 32000,
+      "pointsAwarded": false,
+      "statusHistory": [
+        {
+          "status": "Pending",
+          "note": "Đơn hàng vừa được tạo",
+          "at": "2026-12-05T07:33:23.240Z"
+        }
+      ],
+      "createdAt": "2026-12-05T07:33:23.240Z",
+      "updatedAt": "2026-12-05T07:33:23.240Z"
+    },
+    {
+      "id": "9e0f9699-87eb-4ae8-9761-352274f8be85",
+      "orderCode": "DF261205-8326",
+      "paymentRef": "DF2612058326",
+      "trackingToken": "c70c7b54634f4ee2bd4338ec5f7c3f02",
+      "idempotencyKey": "ord_1796455834504_hoa6b57v",
+      "userId": "c6b52e12-3ca8-498b-bd5d-e288bfa69d26",
+      "customerName": "Quản trị viên DeskFlow",
+      "customerEmail": "admin@example.com",
+      "customerPhone": "0901234567",
+      "address": "t1",
+      "city": "TP. Hồ Chí Minh",
+      "ward": "",
+      "note": "",
+      "shippingMethod": "standard",
+      "paymentMethod": "bank_transfer",
+      "paymentStatus": "unpaid",
+      "status": "Pending",
+      "items": [
+        {
+          "productId": "SP001",
+          "variantId": null,
+          "variantName": null,
+          "sku": "SKU-SP001",
+          "ten": "Điện Thoại Thông Minh X1",
+          "hinh_anh": "https://picsum.photos/400/400?random=1",
+          "unitPrice": 9000,
+          "quantity": 1,
+          "lineTotal": 9000
+        }
+      ],
+      "subtotal": 9000,
+      "shippingFee": 30000,
+      "discountAmount": 0,
+      "voucherCode": null,
+      "totalAmount": 39000,
+      "pointsAwarded": false,
+      "statusHistory": [
+        {
+          "status": "Pending",
+          "note": "Đơn hàng vừa được tạo",
+          "at": "2026-12-05T07:30:42.498Z"
+        }
+      ],
+      "createdAt": "2026-12-05T07:30:42.498Z",
+      "updatedAt": "2026-12-05T07:30:42.498Z"
+    },
+    {
+      "id": "680e475a-d56e-4995-9906-02bec30af8f3",
+      "orderCode": "DF261205-9795",
+      "paymentRef": "DF2612059795",
+      "trackingToken": "02d8d75adeeb4e7ab8d513fabe6062db",
+      "idempotencyKey": "ord_1796455808119_aa67kx8m",
+      "userId": "c6b52e12-3ca8-498b-bd5d-e288bfa69d26",
+      "customerName": "Quản trị viên DeskFlow",
+      "customerEmail": "admin@example.com",
+      "customerPhone": "0901234567",
+      "address": "t1",
+      "city": "TP. Hồ Chí Minh",
+      "ward": "",
+      "note": "",
+      "shippingMethod": "express",
+      "paymentMethod": "bank_transfer",
+      "paymentStatus": "unpaid",
+      "status": "Pending",
+      "items": [
+        {
+          "productId": "SP011",
+          "variantId": null,
+          "variantName": null,
+          "sku": "DF-DESK-01",
+          "ten": "Bàn Nâng Hạ Điện Dual-Motor Pro",
+          "hinh_anh": "https://picsum.photos/seed/deskpro1/600/600",
+          "unitPrice": 6890000,
+          "quantity": 1,
+          "lineTotal": 6890000
+        }
+      ],
+      "subtotal": 6890000,
+      "shippingFee": 60000,
+      "discountAmount": 0,
+      "voucherCode": null,
+      "totalAmount": 6950000,
+      "pointsAwarded": false,
+      "statusHistory": [
+        {
+          "status": "Pending",
+          "note": "Đơn hàng vừa được tạo",
+          "at": "2026-12-05T07:30:23.851Z"
+        }
+      ],
+      "createdAt": "2026-12-05T07:30:23.851Z",
+      "updatedAt": "2026-12-05T07:30:23.851Z"
+    },
+    {
+      "id": "3883f8c5-8fbb-42ca-8284-b0782e397aa6",
+      "orderCode": "DF261201-5710",
+      "paymentRef": "DF2612015710",
+      "trackingToken": "1f10d89c31344807bbd8563e6f4211df",
+      "idempotencyKey": "ord_1796129823673_08ptoyab",
+      "userId": null,
+      "customerName": "hoang",
+      "customerEmail": "baowhy237@gmail.com",
+      "customerPhone": "0946618960",
+      "address": "tq",
+      "city": "TP. Hồ Chí Minh",
+      "ward": "tq",
+      "note": "",
+      "shippingMethod": "standard",
+      "paymentMethod": "bank_transfer",
+      "paymentStatus": "unpaid",
+      "status": "Pending",
+      "items": [
+        {
+          "productId": "SP001",
+          "variantId": null,
+          "variantName": null,
+          "sku": "SKU-SP001",
+          "ten": "Điện Thoại Thông Minh X1",
+          "hinh_anh": "https://picsum.photos/400/400?random=1",
+          "unitPrice": 9000,
+          "quantity": 1,
+          "lineTotal": 9000
+        }
+      ],
+      "subtotal": 9000,
+      "shippingFee": 30000,
+      "discountAmount": 0,
+      "voucherCode": null,
+      "totalAmount": 39000,
+      "pointsAwarded": false,
+      "statusHistory": [
+        {
+          "status": "Pending",
+          "note": "Đơn hàng vừa được tạo",
+          "at": "2026-12-01T12:57:19.171Z"
+        }
+      ],
+      "createdAt": "2026-12-01T12:57:19.171Z",
+      "updatedAt": "2026-12-01T12:57:19.171Z"
+    },
+    {
+      "id": "fd6e44ca-d9ea-48c2-9083-e2e6ee469c8a",
+      "orderCode": "DF261201-9386",
+      "paymentRef": "DF2612019386",
+      "trackingToken": "226333395f574cc7b236f417bb25f072",
+      "idempotencyKey": "ord_1796129749265_ikczrp5j",
+      "userId": null,
+      "customerName": "hoang",
+      "customerEmail": "baowhy237@gmail.com",
+      "customerPhone": "0946619960",
+      "address": "tq",
+      "city": "TP. Hồ Chí Minh",
+      "ward": "rq",
+      "note": "",
+      "shippingMethod": "standard",
+      "paymentMethod": "cod",
+      "paymentStatus": "unpaid",
+      "status": "Pending",
+      "items": [
+        {
+          "productId": "SP001",
+          "variantId": null,
+          "variantName": null,
+          "sku": "SKU-SP001",
+          "ten": "Điện Thoại Thông Minh X1",
+          "hinh_anh": "https://picsum.photos/400/400?random=1",
+          "unitPrice": 9000,
+          "quantity": 1,
+          "lineTotal": 9000
+        }
+      ],
+      "subtotal": 9000,
+      "shippingFee": 30000,
+      "discountAmount": 0,
+      "voucherCode": null,
+      "totalAmount": 39000,
+      "pointsAwarded": false,
+      "statusHistory": [
+        {
+          "status": "Pending",
+          "note": "Đơn hàng vừa được tạo",
+          "at": "2026-12-01T12:56:08.787Z"
+        }
+      ],
+      "createdAt": "2026-12-01T12:56:08.787Z",
+      "updatedAt": "2026-12-01T12:56:08.787Z"
+    },
+    {
+      "id": "bde2fd52-838e-4ba2-8342-67fcc0973204",
+      "orderCode": "DF261201-3928",
+      "paymentRef": "DF2612013928",
+      "trackingToken": "7442050681d8400f8a72da55af15a465",
+      "idempotencyKey": "ord_1796122873867_hynx21fe",
+      "userId": "c6b52e12-3ca8-498b-bd5d-e288bfa69d26",
+      "customerName": "Quản trị viên DeskFlow",
+      "customerEmail": "admin@example.com",
+      "customerPhone": "0901234567",
+      "address": "t4",
+      "city": "TP. Hồ Chí Minh",
+      "ward": "",
+      "note": "",
+      "shippingMethod": "standard",
+      "paymentMethod": "bank_transfer",
+      "paymentStatus": "unpaid",
+      "status": "Pending",
+      "items": [
+        {
+          "productId": "SP001",
+          "variantId": null,
+          "variantName": null,
+          "sku": "SKU-SP001",
+          "ten": "Điện Thoại Thông Minh X1",
+          "hinh_anh": "https://picsum.photos/400/400?random=1",
+          "unitPrice": 9000,
+          "quantity": 1,
+          "lineTotal": 9000
+        }
+      ],
+      "subtotal": 9000,
+      "shippingFee": 30000,
+      "discountAmount": 0,
+      "voucherCode": null,
+      "totalAmount": 39000,
+      "pointsAwarded": false,
+      "statusHistory": [
+        {
+          "status": "Pending",
+          "note": "Đơn hàng vừa được tạo",
+          "at": "2026-12-01T11:01:33.694Z"
+        }
+      ],
+      "createdAt": "2026-12-01T11:01:33.694Z",
+      "updatedAt": "2026-12-01T11:01:33.694Z"
+    },
+    {
+      "id": "6f143b65-4112-40b7-bd66-60a7e308e613",
+      "orderCode": "DF261201-4958",
+      "paymentRef": "DF2612014958",
+      "trackingToken": "aa45e07ba5ed4bb3a9d052adb25beacb",
+      "idempotencyKey": "ord_1796122581527_7b5is36z",
+      "userId": null,
+      "customerName": "hoang hieu",
+      "customerEmail": "baowhy237@gmail.com",
+      "customerPhone": "0946618960",
+      "address": "t7",
+      "city": "TP. Hồ Chí Minh",
+      "ward": "t2",
+      "note": "",
+      "shippingMethod": "standard",
+      "paymentMethod": "bank_transfer",
+      "paymentStatus": "unpaid",
+      "status": "Pending",
+      "items": [
+        {
+          "productId": "SP001",
+          "variantId": null,
+          "variantName": null,
+          "sku": "SKU-SP001",
+          "ten": "Điện Thoại Thông Minh X1",
+          "hinh_anh": "https://picsum.photos/400/400?random=1",
+          "unitPrice": 10625000,
+          "quantity": 1,
+          "lineTotal": 10625000
+        },
+        {
+          "productId": "SP011",
+          "variantId": null,
+          "variantName": null,
+          "sku": "DF-DESK-01",
+          "ten": "Bàn Nâng Hạ Điện Dual-Motor Pro",
+          "hinh_anh": "https://picsum.photos/seed/deskpro1/600/600",
+          "unitPrice": 6890000,
+          "quantity": 1,
+          "lineTotal": 6890000
+        }
+      ],
+      "subtotal": 17515000,
+      "shippingFee": 0,
+      "discountAmount": 0,
+      "voucherCode": null,
+      "totalAmount": 17515000,
+      "pointsAwarded": false,
+      "statusHistory": [
+        {
+          "status": "Pending",
+          "note": "Đơn hàng vừa được tạo",
+          "at": "2026-12-01T10:56:46.480Z"
+        }
+      ],
+      "createdAt": "2026-12-01T10:56:46.480Z",
+      "updatedAt": "2026-12-01T10:56:46.480Z"
+    },
+    {
+      "id": "ec2e8c66-667d-44ae-9314-24b714c11780",
+      "orderCode": "DF261201-6087",
+      "trackingToken": "f472c326982746728d8b4f8cb9f22ff8",
+      "idempotencyKey": "ord_1796114530039_b4zv69ab",
+      "userId": null,
+      "customerName": "ho",
+      "customerEmail": "baowhy237@gmail.com",
+      "customerPhone": "0946618960",
+      "address": "t7",
+      "city": "TP. Hồ Chí Minh",
+      "ward": "",
+      "note": "",
+      "shippingMethod": "standard",
+      "paymentMethod": "bank_transfer",
+      "paymentStatus": "unpaid",
+      "status": "Pending",
+      "items": [
+        {
+          "productId": "SP011",
+          "variantId": null,
+          "variantName": null,
+          "sku": "DF-DESK-01",
+          "ten": "Bàn Nâng Hạ Điện Dual-Motor Pro",
+          "hinh_anh": "https://picsum.photos/seed/deskpro1/600/600",
+          "unitPrice": 6890000,
+          "quantity": 1,
+          "lineTotal": 6890000
+        }
+      ],
+      "subtotal": 6890000,
+      "shippingFee": 0,
+      "discountAmount": 0,
+      "voucherCode": null,
+      "totalAmount": 6890000,
+      "pointsAwarded": false,
+      "statusHistory": [
+        {
+          "status": "Pending",
+          "note": "Đơn hàng vừa được tạo",
+          "at": "2026-12-01T08:42:27.491Z"
+        }
+      ],
+      "createdAt": "2026-12-01T08:42:27.491Z",
+      "updatedAt": "2026-12-01T08:42:27.491Z"
+    },
+    {
+      "id": "b2cf6121-3cc4-45b8-b21d-5f51e89cf525",
+      "orderCode": "DF261201-2211",
+      "trackingToken": "866cba82cd2343b59195c43de356d301",
+      "idempotencyKey": "ord_1796114263347_8zc86rny",
+      "userId": null,
+      "customerName": "hoang trung hieu",
+      "customerEmail": "baowhy237@gmail.com",
+      "customerPhone": "0946618960",
+      "address": "t7",
+      "city": "TP. Hồ Chí Minh",
+      "ward": "",
+      "note": "",
+      "shippingMethod": "standard",
+      "paymentMethod": "bank_transfer",
+      "paymentStatus": "unpaid",
+      "status": "Pending",
+      "items": [
+        {
+          "productId": "SP001",
+          "variantId": null,
+          "variantName": null,
+          "sku": "SKU-SP001",
+          "ten": "Điện Thoại Thông Minh X1",
+          "hinh_anh": "https://picsum.photos/400/400?random=1",
+          "unitPrice": 10625000,
+          "quantity": 1,
+          "lineTotal": 10625000
+        }
+      ],
+      "subtotal": 10625000,
+      "shippingFee": 0,
+      "discountAmount": 0,
+      "voucherCode": null,
+      "totalAmount": 10625000,
+      "pointsAwarded": false,
+      "statusHistory": [
+        {
+          "status": "Pending",
+          "note": "Đơn hàng vừa được tạo",
+          "at": "2026-12-01T08:38:14.654Z"
+        }
+      ],
+      "createdAt": "2026-12-01T08:38:14.654Z",
+      "updatedAt": "2026-12-01T08:38:14.654Z"
+    }
+  ],
+  "vouchers": [
+    {
+      "id": "v-welcome10",
+      "code": "WELCOME10",
+      "name": "Ưu đãi thành viên mới 10%",
+      "discountType": "percent",
+      "discountValue": 10,
+      "minOrderAmount": 300000,
+      "maxDiscountAmount": 250000,
+      "startsAt": "2026-11-30T08:23:31.697Z",
+      "endsAt": "2027-05-30T08:23:31.697Z",
+      "usageLimit": 500,
+      "usedCount": 12,
+      "isActive": true
+    },
+    {
+      "id": "v-desk50k",
+      "code": "DESK50K",
+      "name": "Giảm trực tiếp 50.000đ",
+      "discountType": "fixed",
+      "discountValue": 50000,
+      "minOrderAmount": 500000,
+      "maxDiscountAmount": 50000,
+      "startsAt": "2026-11-30T08:23:31.697Z",
+      "endsAt": "2027-05-30T08:23:31.697Z",
+      "usageLimit": 300,
+      "usedCount": 5,
+      "isActive": true
+    },
+    {
+      "id": "v-freeship",
+      "code": "FREESHIP",
+      "name": "Miễn phí vận chuyển",
+      "discountType": "fixed",
+      "discountValue": 30000,
+      "minOrderAmount": 400000,
+      "maxDiscountAmount": 60000,
+      "startsAt": "2026-11-30T08:23:31.697Z",
+      "endsAt": "2027-05-30T08:23:31.697Z",
+      "usageLimit": 1000,
+      "usedCount": 24,
+      "isActive": true
+    }
+  ],
+  "voucherUsages": [],
+  "reviews": [
+    {
+      "id": "bccb0634-9f77-4b41-8003-d38801d06b56",
+      "productId": "SP004",
+      "userName": "Quản trị viên DeskFlow",
+      "authorName": "Quản trị viên DeskFlow",
+      "rating": 4,
+      "comment": "trai nghiem",
+      "createdAt": "2026-12-08T08:07:18.629Z"
+    }
+  ],
+  "wishlists": [
+    {
+      "userId": "c6b52e12-3ca8-498b-bd5d-e288bfa69d26",
+      "productIds": []
+    }
+  ],
+  "carts": [
+    {
+      "userId": "c6b52e12-3ca8-498b-bd5d-e288bfa69d26",
+      "items": [
+        {
+          "itemId": "bc7759fe-492a-4ab9-9beb-1df905bf7899",
+          "productId": "SP004",
+          "variantId": null,
+          "quantity": 1,
+          "selected": true
+        }
+      ],
+      "updatedAt": "2026-12-08T07:54:29.791Z"
+    }
+  ],
+  "rewardsHistory": [],
+  "rewardCatalog": [
+    {
+      "id": "rw-1",
+      "title": "Voucher giảm 50.000đ",
+      "pointsCost": 100,
+      "discountValue": 50000,
+      "minOrderAmount": 300000,
+      "description": "Đổi 100 điểm lấy mã giảm 50.000đ cho đơn từ 300.000đ."
+    },
+    {
+      "id": "rw-2",
+      "title": "Voucher giảm 150.000đ",
+      "pointsCost": 280,
+      "discountValue": 150000,
+      "minOrderAmount": 800000,
+      "description": "Đổi 280 điểm lấy mã giảm 150.000đ cho đơn từ 800.000đ."
+    },
+    {
+      "id": "rw-3",
+      "title": "Voucher giảm 350.000đ VIP",
+      "pointsCost": 600,
+      "discountValue": 350000,
+      "minOrderAmount": 1500000,
+      "description": "Đổi 600 điểm lấy mã giảm 350.000đ cho đơn từ 1.500.000đ."
+    }
+  ],
+  "blogs": [
+    {
+      "id": "blog-1",
+      "slug": "huong-dan-setup-goc-lam-viec-cong-thai-hoc",
+      "title": "Hướng dẫn setup góc làm việc công thái học chuẩn 90-90-90",
+      "category": "Công thái học",
+      "author": "DeskFlow Editorial",
+      "coverImage": "https://picsum.photos/seed/blogergo1/900/500",
+      "excerpt": "Điều chỉnh độ cao bàn, ghế và khoảng cách màn hình đúng chuẩn giúp giảm đau mỏi vai gáy khi ngồi 8 tiếng mỗi ngày.",
+      "content": "<p>Tư thế ngồi chuẩn bắt đầu từ việc giữ khuỷu tay và đầu gối ở góc 90 độ. Mép trên màn hình nên ngang tầm mắt và cách mắt khoảng 50–70cm.</p><p>Kết hợp bàn nâng hạ điện giúp bạn xen kẽ 45 phút ngồi và 15 phút đứng để tăng tuần hoàn máu và sự tập trung.</p>",
+      "comments": [],
+      "publishedAt": "2026-11-26T08:23:31.697Z"
+    },
+    {
+      "id": "blog-2",
+      "slug": "5-meo-quan-ly-day-cap-gon-gang",
+      "title": "5 mẹo quản lý dây cáp gọn gàng cho bàn làm việc tối giản",
+      "category": "Setup & Decor",
+      "author": "Minh Quân",
+      "coverImage": "https://picsum.photos/seed/blogcable2/900/500",
+      "excerpt": "Biến mớ dây sạc và dây nguồn chằng chịt thành góc làm việc sạch đẹp chỉ với khay giấu dây và dây rút Velcro.",
+      "content": "<p>Một chiếc bàn gọn gàng giúp giảm nhiễu thị giác và tăng năng suất rõ rệt. Hãy bắt đầu bằng việc gắn ổ điện dưới gầm bàn và đi dây dọc theo chân bàn.</p>",
+      "comments": [],
+      "publishedAt": "2026-11-28T08:23:31.697Z"
+    },
+    {
+      "id": "blog-3",
+      "slug": "chon-ban-phim-co-phu-hop-van-phong",
+      "title": "Chọn bàn phím cơ phù hợp cho môi trường văn phòng yên tĩnh",
+      "category": "Thiết bị công nghệ",
+      "author": "DeskFlow Lab",
+      "coverImage": "https://picsum.photos/seed/blogkb3/900/500",
+      "excerpt": "So sánh switch Linear, Tactile và Silent để gõ êm tay suốt cả ngày mà không ảnh hưởng đồng nghiệp.",
+      "content": "<p>Switch Silent hoặc Linear có đệm giảm âm là lựa chọn tối ưu cho không gian làm việc chung, kết hợp keycap PBT chống bóng dầu.</p>",
+      "comments": [],
+      "publishedAt": "2026-11-30T08:23:31.697Z"
+    }
+  ],
+  "contacts": [],
+  "newsletters": [
+    {
+      "id": "576582f0-9ac5-4076-9314-17260f628e1d",
+      "email": "baowhy237@gmail.com",
+      "createdAt": "2026-12-05T08:06:47.994Z"
+    }
+  ],
+  "policies": [
+    {
+      "slug": "shipping",
+      "title": "Chính sách giao hàng",
+      "content": "<p>Giao hàng tiêu chuẩn toàn quốc trong 2–4 ngày làm việc (miễn phí cho đơn từ 1.000.000đ, phí 30.000đ cho đơn dưới 1.000.000đ).</p><p>Giao hàng nhanh nội thành HN & HCM trong 2–4 giờ với mức phí 60.000đ.</p>"
+    },
+    {
+      "slug": "returns",
+      "title": "Chính sách đổi trả & bảo hành",
+      "content": "<p>Đổi trả miễn phí trong 15 ngày nếu sản phẩm có lỗi kỹ thuật từ nhà sản xuất. Bảo hành chính hãng 12–36 tháng tùy dòng sản phẩm.</p>"
+    },
+    {
+      "slug": "privacy",
+      "title": "Chính sách bảo mật",
+      "content": "<p>Mọi thông tin cá nhân, địa chỉ giao hàng và mật khẩu đều được mã hóa và bảo vệ, cam kết không chia sẻ cho bên thứ ba ngoài đơn vị vận chuyển.</p>"
+    },
+    {
+      "slug": "terms",
+      "title": "Điều khoản sử dụng",
+      "content": "<p>Khi đặt hàng trên hệ thống, khách hàng đồng ý cung cấp thông tin người nhận chính xác để đảm bảo quá trình giao nhận đúng hẹn.</p>"
+    }
+  ],
+  "passwordResets": [],
+  "oauthStates": [],
+  "paymentWebhooks": [
+    {
+      "id": "105082065",
+      "status": "order_not_found",
+      "payload": {
+        "gateway": "MBBank",
+        "transactionDate": "2026-12-05 15:16:00",
+        "accountNumber": "0889254590",
+        "subAccount": null,
+        "code": null,
+        "content": "O5CH7L9L4OUI-Hieu dung Zalopay chuyen tien",
+        "transferType": "in",
+        "description": "BankAPINotify O5CH7L9L4OUI-Hieu dung Zalopay chuyen tien",
+        "transferAmount": 120000,
+        "referenceCode": "FT26339057811485",
+        "accumulated": 0,
+        "id": 105082065
+      },
+      "receivedAt": "2026-12-05T08:16:11.018Z"
+    }
+  ],
+  "paymentTransactions": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}

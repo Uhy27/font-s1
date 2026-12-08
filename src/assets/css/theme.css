@@ -1,0 +1,86 @@
+:root {
+  --df-bg: #ffffff;
+  --df-surface: #f7f7f5;
+  --df-surface-2: #efefe9;
+  --df-text: #18181b;
+  --df-muted: #64748b;
+  --df-border: #e5e7eb;
+  --df-primary: #18181b;
+  --df-accent: #e8590c;
+  --df-accent-hover: #d9480f;
+  --df-success: #15803d;
+  --df-danger: #dc2626;
+  --df-radius-sm: 8px;
+  --df-radius-md: 12px;
+  --df-radius-lg: 18px;
+  --df-shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+  --df-shadow-md: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+body {
+  font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--df-text);
+  background-color: var(--df-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+.df-btn-accent {
+  background-color: var(--df-accent);
+  border-color: var(--df-accent);
+  color: #fff;
+}
+
+.df-btn-accent:hover,
+.df-btn-accent:focus {
+  background-color: var(--df-accent-hover);
+  border-color: var(--df-accent-hover);
+  color: #fff;
+}
+
+.df-card {
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-radius: var(--df-radius-md);
+  box-shadow: var(--df-shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.df-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--df-shadow-md);
+}
+
+.df-section {
+  padding: 3.5rem 0;
+}
+
+.df-line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.df-badge-sale {
+  background-color: var(--df-accent);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+}
+
+.df-price-old {
+  text-decoration: line-through;
+  color: var(--df-muted);
+  font-size: 0.875rem;
+}
+
+.df-price-current {
+  color: var(--df-accent);
+  font-weight: 700;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
